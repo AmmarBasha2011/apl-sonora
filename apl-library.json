@@ -1,0 +1,20 @@
+{
+  "name": "sonora",
+  "package": "sonora",
+  "version": "1.0.0",
+  "title": "مكتبة sonora للغة APL",
+  "description": "مكتبة sonora للغة APL. كلمات عربية للغة APL تلف حزمة sonora.",
+  "entry": "sonora_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sonora"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sonora"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sonora"
+}
